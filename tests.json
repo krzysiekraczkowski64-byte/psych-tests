@@ -1,0 +1,45 @@
+{
+  "tests": [
+    {
+      "id": "PHQ9",
+      "title": "Depresja (PHQ-9)",
+      "questions": [
+        {"id": 1, "text": "Małe zainteresowanie wykonywanymi czynnościami"},
+        {"id": 2, "text": "Uczucie smutku lub beznadziejności"},
+        {"id": 3, "text": "Problemy ze snem"},
+        {"id": 4, "text": "Zmęczenie lub brak energii"},
+        {"id": 5, "text": "Brak apetytu lub przejadanie się"},
+        {"id": 6, "text": "Poczucie niezadowolenia z siebie"},
+        {"id": 7, "text": "Problemy ze skupieniem"},
+        {"id": 8, "text": "Zaburzenia ruchowe lub pobudzenie"},
+        {"id": 9, "text": "Myśli o samookaleczeniu"}
+      ]
+    },
+    {
+      "id": "GAD7",
+      "title": "Lęk (GAD-7)",
+      "questions": [
+        {"id": 1, "text": "Uczucie niepokoju"},
+        {"id": 2, "text": "Trudności w kontrolowaniu martwienia się"},
+        {"id": 3, "text": "Zbytnie martwienie się"},
+        {"id": 4, "text": "Trudności z relaksem"},
+        {"id": 5, "text": "Brak spokoju"},
+        {"id": 6, "text": "Łatwe irytowanie się"},
+        {"id": 7, "text": "Uczucie lęku"}
+      ]
+    },
+    {
+      "id": "DASS21",
+      "title": "Stres (DASS-21)",
+      "questions": [
+        {"id": 1, "text": "Czuję się napięty lub zestresowany"},
+        {"id": 2, "text": "Nie mogę się zrelaksować"},
+        {"id": 3, "text": "Trudności z kontrolowaniem emocji"},
+        {"id": 4, "text": "Poczucie przytłoczenia"},
+        {"id": 5, "text": "Łatwo się denerwuję"},
+        {"id": 6, "text": "Niepokój w różnych sytuacjach"},
+        {"id": 7, "text": "Trudności w koncentracji"}
+      ]
+    }
+  ]
+}
